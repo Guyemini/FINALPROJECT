@@ -1,57 +1,67 @@
 :root {
-  --bg: #f4efe7;
-  --primary: #8b4a2f;
-  --secondary: #d08c5b;
-  --accent: #caa472;
-  --dark: #2f1b12;
-  --card: #fff6ec;
+  --primary: #6b3f2a;
+  --secondary: #c07a4a;
+  --text: #1f1a17;
+  --card: #fff8f1;
+  --accent: #a56a3a;
 }
 
 body {
   margin: 0;
-  font-family: Arial;
-  background: var(--bg);
-  color: var(--dark);
+  font-family: Arial, sans-serif;
+  color: var(--text);
+
+  /* רקע אלכסוני חום → אפור → לבן */
+  background: linear-gradient(
+    135deg,
+    #8b5a2b 0%,     /* חום וינטג׳ למעלה שמאל */
+    #b0b0b0 50%,    /* אפור באמצע */
+    #ffffff 100%    /* לבן למטה ימין */
+  );
+  min-height: 100vh;
 }
 
-/* Navbar */
+/* כל האתר במרכז כמו חנות פרימיום */
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* NAVBAR */
 nav {
-  background: var(--primary);
-  color: white;
-  padding: 15px;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  padding: 18px 0;
 }
 
-/* Buttons */
+/* כפתורים */
 button {
-  background: var(--secondary);
+  background: var(--primary);
+  color: white;
   border: none;
-  padding: 10px 15px;
-  border-radius: 8px;
+  padding: 10px 14px;
+  border-radius: 6px;
   cursor: pointer;
-  color: var(--dark);
 }
 
 button:hover {
-  background: var(--accent);
-  transform: scale(1.05);
+  background: var(--secondary);
 }
 
-/* Cards */
+/* כרטיסי מוצר */
 .card {
   background: var(--card);
-  padding: 15px;
   border-radius: 12px;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
 }
 
-/* Footer */
+/* FOOTER */
 footer {
-  background: var(--dark);
-  color: white;
+  margin-top: 60px;
   text-align: center;
-  padding: 10px;
-  margin-top: 40px;
+  padding: 20px;
+  opacity: 0.7;
 }
